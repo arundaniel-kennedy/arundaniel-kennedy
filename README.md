@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+💬 I'm a graduate student at Khoury College of Compouter Science - Northeastern university, Boston. 
+
+🤔 I have 5 years of experience in web dev and love making projects as you can see from my repos.
+
+🌱 Looking forward to learn more about ML models and AI related stuff.
+
+📫 Contact me at hi@arundanielk.dev or hi@arundanielk.com
+
+⚡ Fun Fact that you did not ask about: I love Bible, Games and Music!!!
+
 <!--
 **arundaniel-kennedy/arundaniel-kennedy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
